@@ -122,7 +122,7 @@ Create a database named `skillbridge` in PostgreSQL, or use another database nam
 ### 6. Run the application
 
 ```bash
-uvicorn main:app --reload
+fastapi dev app/main.py
 ```
 
 The API will be available at:

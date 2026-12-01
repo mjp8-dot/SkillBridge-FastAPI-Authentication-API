@@ -5,8 +5,8 @@ class _User(SQLModel, table=True):
 
     id : int | None = Field(default=None, primary_key=True)
     name : str
-    email : str
-    username : str
+    email : str = Field(unique=True, index=True)
+    username : str = Field(unique=True, index=True)
     password : str
     bio : str | None = None
     location : str | None = None

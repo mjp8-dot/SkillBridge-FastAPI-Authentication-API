@@ -9,7 +9,7 @@ public_router = APIRouter(
     tags=["Public"]
     )
 
-@public_router.get("{user_id}")
+@public_router.get("/{user_id}")
 async def get_user_profile(user_id: int, session: AsyncSession = Depends(get_session)):
 
     user = await session.get(_User, user_id)
