@@ -1,0 +1,12 @@
+fastapi[standard]
+sqlmodel
+pydantic
+sqlalchemy
+rich
+psycopg2-binary
+dotenv
+passlib
+sqlalchemy[asyncio]
+asyncpg
+bcrypt
+PyJWT
