@@ -1,4 +1,5 @@
 from datetime import datetime, timezone
+from uuid import UUID
 from sqlmodel import SQLModel, Field
 
 class _User(SQLModel, table=True):
@@ -15,3 +16,7 @@ class _User(SQLModel, table=True):
         default_factory=lambda: datetime.now(timezone.utc)
     )   
 
+class BlackList(SQLModel, table=True):
+
+    jti :  UUID = Field(primary_key=True)
+    

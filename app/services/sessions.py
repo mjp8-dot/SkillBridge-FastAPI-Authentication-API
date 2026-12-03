@@ -2,7 +2,7 @@ from sqlalchemy.ext.asyncio import create_async_engine, AsyncSession, async_sess
 from dotenv import load_dotenv
 import os
 from sqlmodel import SQLModel
-from app.models.database import _User
+from app.models.database import _User, BlackList
 
 load_dotenv()
 

@@ -2,6 +2,7 @@ from jwt import encode, decode, ExpiredSignatureError, InvalidTokenError
 from datetime import datetime, timedelta, timezone
 from dotenv import load_dotenv
 import os
+from uuid import uuid4
 
 load_dotenv()
 
@@ -12,6 +13,8 @@ def generate_access_token(data: dict, expires_delta : timedelta = timedelta(days
     payload = data.copy()
 
     expire = datetime.now(timezone.utc) + expires_delta
+
+    payload["jti"] = str(uuid4())  # Generate a unique identifier for the token
 
     payload["exp"] = expire
 
