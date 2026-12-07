@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Updated</title>
+</head>
+
+<body style="margin:0; padding:0; background-color:#f4f6f8; font-family:Arial,sans-serif;">
+
+    <div style="max-width:600px; margin:40px auto; background:#ffffff; border-radius:12px; overflow:hidden;">
+
+        <div style="background:#2563eb; padding:30px; text-align:center; color:white;">
+            <h1 style="margin:0;">Profile Updated!</h1>
+            <p style="margin-bottom:0;">Your account information has been updated.</p>
+        </div>
+
+        <div style="padding:30px; color:#333333;">
+
+            <h2>Hello {{ username }}!</h2>
+
+            <p>
+                Your SkillBridge profile was successfully updated.
+            </p>
+
+            <p><strong>Updated information:</strong></p>
+
+            <div style="background:#f4f6f8; padding:20px; border-radius:8px;">
+
+                {% for field in updated_fields %}
+                    <p>{{ field }}</p>
+                {% endfor %}
+
+            </div>
+
+            <p>
+                If you did not make these changes,
+                please review your account security.
+            </p>
+
+            <p style="margin-top:30px;">
+                Best regards,<br>
+                <strong>Team SkillBridge</strong>
+            </p>
+
+        </div>
+
+        <div style="background:#f4f6f8; padding:18px; text-align:center; color:#777777; font-size:12px;">
+            This is an automated email from SkillBridge.
+        </div>
+
+    </div>
+
+</body>
+</html>

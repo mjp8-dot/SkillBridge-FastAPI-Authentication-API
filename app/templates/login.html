@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Notification</title>
+</head>
+
+<body style="margin:0; padding:0; background-color:#f4f6f8; font-family:Arial,sans-serif;">
+
+    <div style="max-width:600px; margin:40px auto; background:#ffffff; border-radius:12px; overflow:hidden;">
+
+        <div style="background:#2563eb; padding:30px; text-align:center; color:white;">
+            <h1 style="margin:0;">Login Successful</h1>
+            <p style="margin-bottom:0;">Your SkillBridge account was accessed.</p>
+        </div>
+
+        <div style="padding:30px; color:#333333;">
+
+            <h2>Hello {{ username }}!</h2>
+
+            <p>
+                This is to inform you that a successful login
+                was detected on your SkillBridge account.
+            </p>
+
+            <div style="background:#f4f6f8; padding:20px; border-radius:8px; margin:20px 0;">
+
+                <p><strong>Username:</strong> {{ username }}</p>
+
+                <p><strong>Login Time:</strong> {{ login_time }}</p>
+
+            </div>
+
+            <p>
+                If this was you, no further action is required.
+            </p>
+
+            <p>
+                If you do not recognise this activity,
+                consider changing your password and reviewing
+                your account security.
+            </p>
+
+            <p style="margin-top:30px;">
+                Best regards,<br>
+                <strong>Team SkillBridge</strong>
+            </p>
+
+        </div>
+
+        <div style="background:#f4f6f8; padding:18px; text-align:center; color:#777777; font-size:12px;">
+            This is an automated security notification from SkillBridge.
+        </div>
+
+    </div>
+
+</body>
+</html>
